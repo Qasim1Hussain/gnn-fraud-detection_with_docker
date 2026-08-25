@@ -1,0 +1,26 @@
+# Large input data: mount it when running the container
+dataset/
+
+# Generated outputs: do not bake into the image
+artifacts/
+pipelines_src/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter and editor files
+.ipynb_checkpoints/
+.vscode/
+Notebooks/
+
+# Git metadata and miscellaneous files
+.git/
+.gitignore
+*.log
+.DS_Store
